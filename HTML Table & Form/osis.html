@@ -1,0 +1,73 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Form Pendaftaran OSIS</title>
+    <style>
+        body { font-family: "Times New Roman", Times, serif; display: flex; justify-content: center; padding-top: 20px; }
+        .container { border: 1px solid #000; width: 500px; padding-bottom: 15px; }
+        .header { background: blue; color: white; text-align: center; padding: 10px; font-weight: bold; font-size: 18px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        td { padding: 6px 15px; vertical-align: top; font-size: 16px; }
+        input[type="text"], input[type="tel"], select, textarea { width: 100%; padding: 3px; font-family: inherit; }
+        textarea { height: 150px; }
+        .center { text-align: center; margin-top: 15px; }
+        button { font-family: inherit; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">FORM PENDAFTARAN OSIS</div>
+    <form>
+        <table>
+            <tr><td>Nama Lengkap</td><td><input type="text" placeholder="Nama Lengkap"></td></tr>
+            <tr><td>Nama Panggilan</td><td><input type="text" placeholder="Nama Panggilan"></td></tr>
+            <tr><td>Tempat Tanggal Lahir</td><td><input type="text" placeholder="dd/mm/yyyy"></td></tr>
+            <tr>
+                <td>Jenis Kelamin</td>
+                <td>
+                    Laki-Laki <input type="radio" name="jk">
+                    Perempuan <input type="radio" name="jk">
+                </td>
+            </tr>
+            <tr><td>Nomor Telepon</td><td><input type="tel" placeholder="Telepon"></td></tr>
+            <tr>
+                <td>Jurusan</td>
+                <td>
+                    IPA <input type="radio" name="jur">
+                    IPS <input type="radio" name="jur">
+                    BAHASA <input type="radio" name="jur">
+                </td>
+            </tr>
+            <tr>
+                <td>Agama</td>
+                <td>
+                    <select>
+                        <option>Islam</option>
+                        <option>Kristen</option>
+                        <option>Katolik</option>
+                        <option>Hindu</option>
+                        <option>Buddha</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Hobi</td>
+                <td>
+                    Membaca Buku <input type="checkbox">
+                    Menulis <input type="checkbox">
+                    dll <input type="checkbox">
+                </td>
+            </tr>
+            <tr><td>Alasan/Motivasi untuk mendaftar</td><td><textarea></textarea></td></tr>
+            <tr><td>Foto 3X4</td><td><input type="file"></td></tr>
+        </table>
+        <div class="center">
+            <button type="submit">Daftar</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
